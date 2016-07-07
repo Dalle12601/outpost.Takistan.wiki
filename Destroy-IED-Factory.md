@@ -1,0 +1,1 @@
+`_nah = ["Title", "DeskL", []] execVM "task_clear_IED_factory.sqf";`
