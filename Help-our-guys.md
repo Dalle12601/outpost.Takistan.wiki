@@ -1,11 +1,10 @@
-_nah = ["Title", "DeskL", "marker_0",  "ASSIGNED", "marker_1", "marker_2"] execVM "task_delivery_to_FOB.sqf";
+_nah = ["Title", "DescL", "Destination", "State", "enemySpawn1", "enemySpawn2"] execVM "task_help_our_guys.sqf";
 
 
 This function takes 7 parameters:
-* 0: Title of the task to make
-* 1: Description for the task
-* 2: Marker name where the suplies need to be delivered
-* 3: Task state. Just use "ASSIGNED".
-* 4: Where to spawn the cargo
-* 5: Enemy spawn 1
-* 6: Enemy spawn 2
+* 0: Title of the task to make (string)
+* 1: Description for the task (string)
+* 2: Marker name to spawn our guys at (marker name)
+* 3: Task state. Just use "ASSIGNED". (string)
+* 4: Enemy spawn position 1 (marker name)
+* 5: Enemy spawn position 2 (marker name)
