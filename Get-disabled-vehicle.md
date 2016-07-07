@@ -1,0 +1,1 @@
+`_nah = ["Title", "DeskL", "marker_transportTo",  "ASSIGNED", "marker_start", "marker_E1", "marker_E2"] execVM "task_get_disabled_vehicle.sqf";`
