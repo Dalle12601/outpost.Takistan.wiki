@@ -1,4 +1,4 @@
-_nah = ["Rescue Patrol", "Rescue a patrol from an ambush", "marker_patrol_1",  "ASSIGNED", ["marker_rp_e_1", "marker_rp_e_2"]] execVM "task_help_our_guys.sqf";
+'_nah = ["Rescue Patrol", "Rescue a patrol from an ambush", "marker_patrol_1",  "ASSIGNED", ["marker_rp_e_1", "marker_rp_e_2"]] execVM "task_help_our_guys.sqf";'
 
 
 This function takes 7 parameters:
