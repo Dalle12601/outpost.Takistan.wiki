@@ -1,5 +1,5 @@
 ### Overview
-* [Modlist](https://github.com/Dalle12601/outpost.Takistan/wiki)
+* [Modlist](https://github.com/Dalle12601/outpost.Takistan/wiki/Modlist)
 
 ### Tasks
 * [Clear enemies out of AO](https://github.com/Dalle12601/outpost.Takistan/wiki/Clear-enemies-out-of-AO)
